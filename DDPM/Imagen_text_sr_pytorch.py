@@ -12,7 +12,7 @@ from torchvision import transforms as T
 from shutil import copyfile
 
 import sys
-sys.path.append('.')
+sys.path.append(os.path.join(os.path.dirname(__file__), '..'))
 
 from utils.seed_everything import seed_everything
 from utils import log
@@ -183,9 +183,9 @@ if __name__ == '__main__':
     parser.add_argument('-s', '--start_epoch', type=int,
                         default=16, help='Number of starting epoch')
     parser.add_argument('-d', '--data_root', type=str,
-                        default='/home/a.sebaq/RSICD_optimal', help='Path to data directory')
+                        default='/home/asebaq/dev/Generative-Models/RSICD_optimal', help='Path to data directory')
     parser.add_argument('-l', '--log_dir', type=str,
-                        default='/home/a.sebaq/Generative-Models/DDPM/logs/exp_imagen_text_sr_t5_base_bs64', 
+                        default='/home/asebaq/dev/Generative-Models/DDPM/logs/exp_imagen_text_sr_t5_base_bs64', 
                         help='Path to log directory')
 
     args = parser.parse_args()
